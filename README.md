@@ -19,7 +19,7 @@ readable plain text and the app still works offline.
   selector, a mixed drill (random topic + difficulty, scored), and the formula sheet.
 - Each topic: **Learn** (short explanation), **Tricks** (recognition cues, traps, memory aids),
   **Worked** (full solution with a reason for every step), **Practice** (randomized, Easy/Medium/Hard).
-- Answers are checked by evaluation, not string matching: fractions vs decimals, `ax3/3 + C` vs
+- Answers are checked by evaluation, not string matching: fractions vs decimals, `x^3/3 + C` vs
   `0.333x^3`, `(-inf, 2) U (3, inf)` vs `(-∞, 2) ∪ (3, ∞)` are all accepted.
 - Progress lives in `localStorage` on the device. Nothing is sent anywhere.
 
