@@ -11,6 +11,7 @@
   var LEVEL_LABEL = { easy: 'Easy', medium: 'Medium', hard: 'Hard' };
   var practiceStore = {};   // key -> practice instance (keeps the current problem across tabs)
   var mixedSession = { attempted: 0, correct: 0 };
+  var prevRoute = null;     // where we came from, so a return trip can behave differently
 
   /* ---------------- tiny DOM helpers ---------------- */
 
@@ -32,6 +33,42 @@
     var d = el('div', cls || 'lesson__p');
     Tex.rich(d, text);
     return d;
+  }
+
+  /* ---------------- Delta, the little mascot ---------------- */
+
+  var MASCOT_ART =
+    '<svg class="mascot__art" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
+      '<defs><linearGradient id="deltaFill" x1="0" y1="0" x2="0" y2="1">' +
+        '<stop offset="0" stop-color="#84f2e0"/><stop offset="1" stop-color="#35c9b4"/>' +
+      '</linearGradient></defs>' +
+      '<path d="M32 8.6c2.3 0 4.4 1.2 5.6 3.2l17.2 29c1.2 2 1.2 4.4 0 6.4-1.2 2-3.2 3.2-5.5 3.2H14.7c-2.3 0-4.3-1.2-5.5-3.2-1.2-2-1.2-4.4 0-6.4l17.2-29C27.6 9.8 29.7 8.6 32 8.6z" fill="url(#deltaFill)" stroke="#0a2422" stroke-width="1.6"/>' +
+      '<circle class="mascot__eye" cx="25" cy="35.5" r="3.3" fill="#07201e"/>' +
+      '<circle class="mascot__eye" cx="39" cy="35.5" r="3.3" fill="#07201e"/>' +
+      '<path d="M26.5 43.5c1.6 2 3.5 3 5.5 3s3.9-1 5.5-3" fill="none" stroke="#07201e" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<circle cx="18.6" cy="41.5" r="2.5" fill="#ff9db4" opacity=".5"/>' +
+      '<circle cx="45.4" cy="41.5" r="2.5" fill="#ff9db4" opacity=".5"/>' +
+    '</svg>';
+
+  var MASCOT_TIPS = {
+    'related-rates': 'Relate, then differentiate, then substitute. In that order, every time.',
+    'extrema-mvt': 'Check the endpoints — they are candidates too.',
+    'curve-sketching': 'f′ says where to go. f″ says how it bends.',
+    'optimization': 'One constraint, one substitution. Then it is just a max or a min.',
+    'antiderivatives': 'Up one, divide by the new one, then + C.',
+    'lhopital': '0/0 or ∞/∞ only — and differentiate top and bottom separately.'
+  };
+
+  function mascot(tip, small) {
+    var wrap = el('div', 'mascot' + (small ? ' mascot--sm' : ''));
+    var art = el('div', 'mascot__art-wrap');
+    art.innerHTML = MASCOT_ART;
+    wrap.appendChild(art);
+    var bubble = el('div', 'mascot__bubble');
+    bubble.appendChild(el('div', 'mascot__name', 'Delta'));
+    bubble.appendChild(el('div', 'mascot__tip', tip));
+    wrap.appendChild(bubble);
+    return wrap;
   }
 
   function chrome(title, right, showBack) {
@@ -60,8 +97,10 @@
 
   function render() {
     var r = route();
+    var prev = prevRoute;
+    prevRoute = r;
     view.innerHTML = '';
-    if (r.name === 'topic') renderTopic(r);
+    if (r.name === 'topic') renderTopic(r, prev);
     else if (r.name === 'mixed') renderMixed();
     else if (r.name === 'formulas') renderFormulas();
     else renderHome();
@@ -79,7 +118,8 @@
     hero.appendChild(el('div', 'hero__eyebrow', 'Final exam · tonight'));
     hero.appendChild(el('h1', null, 'Calculus 1, one last pass'));
     hero.appendChild(el('p', 'hero__sub',
-      'Six topics, the shortcuts that actually save time, and unlimited practice with real step-by-step solutions.'));
+      'Six topics. Learn the shortcut, then drill it until it is boring.'));
+    hero.appendChild(el('p', 'hero__how', 'Pick a topic → Learn, Tricks, then Practice.'));
     wrap.appendChild(hero);
 
     /* difficulty */
@@ -98,7 +138,7 @@
       seg.appendChild(b);
     });
     diffCard.appendChild(seg);
-    diffCard.appendChild(el('p', 'answer__help', 'Sets the default level when you open a topic. You can change it inside any topic.'));
+    diffCard.appendChild(el('p', 'answer__help', 'Default level. Change it inside any topic.'));
     wrap.appendChild(diffCard);
 
     /* mixed drill */
@@ -138,7 +178,7 @@
         'All topics: ' + overall.correct + ' of ' + overall.attempted + ' correct on the first try.');
       wrap.appendChild(line);
     }
-    wrap.appendChild(el('div', 'footer-note', 'Progress is saved on this device only. Nothing leaves your phone.'));
+    wrap.appendChild(el('div', 'footer-note', 'Progress stays on this device.'));
 
     view.appendChild(wrap);
   }
@@ -178,7 +218,7 @@
     ['practice', 'Practice']
   ];
 
-  function renderTopic(r) {
+  function renderTopic(r, prev) {
     var topic = TB.byId(r.id);
     if (!topic) { go('#/'); return; }
 
@@ -203,14 +243,14 @@
 
     if (r.tab === 'tricks') renderTricks(body, topic);
     else if (r.tab === 'example') renderExamples(body, topic);
-    else if (r.tab === 'practice') renderPracticeTab(body, topic);
+    else if (r.tab === 'practice') renderPracticeTab(body, topic, prev);
     else renderLearn(body, topic);
   }
 
   function renderLearn(host, topic) {
     var card = el('section', 'card');
     card.appendChild(el('h2', null, topic.title));
-    card.appendChild(el('p', 'hero__sub', topic.hook));
+    card.appendChild(mascot(MASCOT_TIPS[topic.id] || 'Learn the recipe, then drill it until it is boring.'));
     host.appendChild(card);
 
     topic.lesson.forEach(function (block) {
@@ -263,6 +303,9 @@
 
   function renderTricks(host, topic) {
     var s = topic.shortcuts || {};
+    var strip = el('div', 'mascot-strip');
+    strip.appendChild(mascot('Cues first, then traps — the traps are where the points go.', true));
+    host.appendChild(strip);
     if (s.cues) host.appendChild(ruleGroup('If you see this → do that', s.cues, 'cue', '→'));
     if (s.traps) host.appendChild(ruleGroup('Traps and lost points', s.traps, 'trap', '!'));
     if (s.memory) host.appendChild(ruleGroup('Memory aids', s.memory, 'mem', '★'));
@@ -349,8 +392,7 @@
     function refreshStats() {
       if (!st.statsEl || opts.mode !== 'topic') return;
       var s = State.diffStats(opts.topicId, st.difficulty);
-      var pct = s.attempted ? Math.round((100 * s.correct) / s.attempted) : 0;
-      st.statsEl.textContent = s.correct + ' / ' + s.attempted + ' correct on the first try · ' + pct + '%';
+      st.statsEl.textContent = s.correct + '/' + s.attempted + ' correct first try';
     }
 
     function newProblem() {
@@ -396,13 +438,9 @@
 
     function helpFor(answer) {
       if (!answer) return '';
-      if (answer.kind === 'interval') {
-        return 'Interval notation like (-∞, 2) ∪ (3, ∞), or inequalities like x > 3. Brackets are forgiving.';
-      }
-      if (answer.kind === 'expr') {
-        return 'Use ^ for powers, / for fractions, sqrt( ) for roots, ln( ) for logs. Decimal or fractional coefficients both work.';
-      }
-      return 'Fractions, decimals and expressions like 3pi/2 all work.';
+      if (answer.kind === 'interval') return 'Type (-∞, 2) ∪ (3, ∞), or x > 3.';
+      if (answer.kind === 'expr') return '^ powers · / fractions · sqrt( ) · ln( ). Decimals or fractions both fine.';
+      return 'Fractions, decimals, or 3pi/2 all work.';
     }
 
     function insertAtCursor(input, text) {
@@ -439,10 +477,12 @@
 
       var card = el('section', 'card');
 
-      var meta = el('div', 'practice__meta');
-      meta.appendChild(el('span', 'pill pill--topic', p.__topic.title));
-      meta.appendChild(el('span', 'pill pill--' + p.__diff, LEVEL_LABEL[p.__diff]));
-      card.appendChild(meta);
+      if (opts.mode === 'mixed') {
+        var meta = el('div', 'practice__meta');
+        meta.appendChild(el('span', 'pill pill--topic', p.__topic.title));
+        meta.appendChild(el('span', 'pill pill--' + p.__diff, LEVEL_LABEL[p.__diff]));
+        card.appendChild(meta);
+      }
 
       var prompt = el('div', 'problem__prompt');
       Tex.rich(prompt, p.prompt);
@@ -567,11 +607,12 @@
 
     return {
       host: host,
-      reset: newProblem
+      reset: newProblem,
+      isGraded: function () { return st.graded; }
     };
   }
 
-  function renderPracticeTab(host, topic) {
+  function renderPracticeTab(host, topic, prev) {
     var key = 'topic:' + topic.id;
     var practice = practiceStore[key];
     if (!practice) {
@@ -582,6 +623,15 @@
       });
       practiceStore[key] = practice;
     }
+    /* arriving from outside the topic starts on an unanswered problem;
+       flipping between this topic's tabs keeps what is on screen */
+    var sameTopic = prev && prev.name === 'topic' && prev.id === topic.id;
+    if (practice.isGraded() && !sameTopic) practice.reset();
+
+    /* keep the segment in step with the level chosen on the home screen */
+    var want = practice.host.querySelector('.seg__btn[data-diff="' + State.difficulty + '"]');
+    if (want && want.getAttribute('aria-selected') !== 'true') want.click();
+
     host.appendChild(practice.host);
   }
 
@@ -596,7 +646,7 @@
     var intro = el('section', 'card');
     intro.appendChild(el('h2', null, 'Mini final'));
     intro.appendChild(el('p', 'hero__sub',
-      'Random topic, random difficulty. Answer honestly and this is a fair snapshot of where you are.'));
+      'Random topic, random level, scored as you go. Answer honestly.'));
     var line = el('div', 'scoreline');
     var score = el('span', 'scoreline__num', '0 / 0');
     line.appendChild(score);
@@ -630,6 +680,7 @@
     var intro = el('section', 'card');
     intro.appendChild(el('h2', null, 'Two-minute skim'));
     intro.appendChild(el('p', 'hero__sub', 'If you only reread one thing before class, reread this.'));
+    intro.appendChild(mascot('Read it once out loud. That is the whole sheet.', true));
     wrap.appendChild(intro);
 
     FORMULAS.forEach(function (section) {
