@@ -1,1 +1,82 @@
-LyogVGhlIHR3by1taW51dGUgcmVmZXJlbmNlIHNoZWV0LiAqLwooZnVuY3Rpb24gKGdsb2JhbCkgewogICd1c2Ugc3RyaWN0JzsKCiAgZ2xvYmFsLkZPUk1VTEFTID0gWwogICAgewogICAgICB0aXRsZTogJ0Rlcml2YXRpdmUgcnVsZXMgeW91IHdpbGwgYWN0dWFsbHkgdXNlJywKICAgICAgaXRlbXM6IFsKICAgICAgICB7IGxhYmVsOiAnUG93ZXIgcnVsZScsIHRleDogJ1xcZnJhY3tkfXtkeH14XntufT1ueF57bi0xfScgfSwKICAgICAgICB7IGxhYmVsOiAnQ2hhaW4gcnVsZScsIHRleDogJ1xcZnJhY3tkfXtkeH1mKGcoeCkpPWZcJyhnKHgpKVxcLGdcJyh4KScgfSwKICAgICAgICB7IGxhYmVsOiAnUHJvZHVjdCcsIHRleDogJyh1dilcJz11XCd2K3V2XCcnIH0sCiAgICAgICAgeyBsYWJlbDogJ1F1b3RpZW50JywgdGV4OiAnXFxsZWZ0KFxcZnJhY3t1fXt2fVxccmlnaHQpXCc9XFxmcmFje3VcJ3YtdXZcJ317dl57Mn19JyB9LAogICAgICAgIHsgbGFiZWw6ICdUaGUgdGhyZWUgeW91IGZvcmdldCcsIHRleDogJ1xcZnJhY3tkfXtkeH1cXHNpbiB4PVxcY29zIHgsXFxxdWFkIFxcZnJhY3tkfXtkeH1cXGNvcyB4PS1cXHNpbiB4LFxccXVhZCBcXGZyYWN7ZH17ZHh9XFxsbiB4PVxcZnJhY3sxfXt4fScgfSwKICAgICAgICB7IGxhYmVsOiAnRXhwb25lbnRpYWwnLCB0ZXg6ICdcXGZyYWN7ZH17ZHh9ZV57eH09ZV57eH0sXFxxcXVhZCBcXGZyYWN7ZH17ZHh9ZV57a3h9PWtlXntreH0nIH0sCiAgICAgICAgeyBsYWJlbDogJ1RyaWcgZXh0cmFzJywgdGV4OiAnXFxmcmFje2R9e2R4fVxcdGFuIHg9XFxzZWNeezJ9eCxcXHF1YWQgXFxmcmFje2R9e2R4fVxcc2VjIHg9XFxzZWMgeFxcdGFuIHgnIH0KICAgICAgXQogICAgfSwKICAgIHsKICAgICAgdGl0bGU6ICdSZWxhdGVkIHJhdGVzIOKAlCB0aGUgcmVsYXRpb25zJywKICAgICAgaXRlbXM6IFsKICAgICAgICB7IGxhYmVsOiAnQ2lyY2xlJywgdGV4OiAnQT1cXHBpIHJeezJ9XFw7XFxSaWdodGFycm93XFw7XFxmcmFje2RBfXtkdH09MlxccGkgclxcZnJhY3tkcn17ZHR9JyB9LAogICAgICAgIHsgbGFiZWw6ICdTcGhlcmUnLCB0ZXg6ICdWPVxcZnJhY3s0fXszfVxccGkgcl57M31cXDtcXFJpZ2h0YXJyb3dcXDtcXGZyYWN7ZFZ9e2R0fT00XFxwaSByXnsyfVxcZnJhY3tkcn17ZHR9JyB9LAogICAgICAgIHsgbGFiZWw6ICdDdWJlIC8gc3F1YXJlJywgdGV4OiAnVj1zXnszfVxcUmlnaHRhcnJvdyBcXGZyYWN7ZFZ9e2R0fT0zc157Mn1cXGZyYWN7ZHN9e2R0fSxcXHF1YWQgQT1zXnsyfVxcUmlnaHRhcnJvd1xcZnJhY3tkQX17ZHR9PTJzXFxmcmFje2RzfXtkdH0nIH0sCiAgICAgICAgeyBsYWJlbDogJ1JpZ2h0IHRyaWFuZ2xlIChjb25zdGFudCBoeXBvdGVudXNlKScsIHRleDogJ3heezJ9K3leezJ9PWNeezJ9XFw7XFxSaWdodGFycm93XFw7eFxcZnJhY3tkeH17ZHR9K3lcXGZyYWN7ZHl9e2R0fT0wJyB9LAogICAgICAgIHsgbGFiZWw6ICdDb25lIChzaW1pbGFyIHRyaWFuZ2xlcyknLCB0ZXg6ICdcXGZyYWN7cn17aH09XFxmcmFje1J9e0h9LFxccXVhZCBWPVxcZnJhY3tcXHBpfXszfXJeezJ9aD1cXGZyYWN7XFxwaSBSXnsyfX17M0heezJ9fWheezN9JyB9LAogICAgICAgIHsgbGFiZWw6ICdDeWxpbmRlcicsIHRleDogJ1Y9XFxwaSByXnsyfWgnIH0KICAgICAgXQogICAgfSwKICAgIHsKICAgICAgdGl0bGU6ICdFeHRyZW1hLCBSb2xsZSwgTWVhbiBWYWx1ZSBUaGVvcmVtJywKICAgICAgaXRlbXM6IFsKICAgICAgICB7IGxhYmVsOiAnRXh0cmVtZSBWYWx1ZSBUaGVvcmVtJywgdGV4OiAnZiBcXHRleHR7IGNvbnRpbnVvdXMgb24gfSBbYSxiXSBcXDtcXFJpZ2h0YXJyb3dcXDsgXFx0ZXh0e2Fic29sdXRlIG1heCBhbmQgbWluIGV4aXN0fScgfSwKICAgICAgICB7IGxhYmVsOiAnQ2FuZGlkYXRlcyBmb3IgYWJzb2x1dGUgZXh0cmVtYScsIHRleDogJ1xcdGV4dHtjcml0aWNhbCBwb2ludHMgaW4gfSAoYSxiKSBcXDsrXFw7IFxcdGV4dHtlbmRwb2ludHMgfSBhLFxcLGInIH0sCiAgICAgICAgeyBsYWJlbDogJ1JvbGxlJywgdGV4OiAnZihhKT1mKGIpIFxcO1xcUmlnaHRhcnJvd1xcOyBcXGV4aXN0c1xcLGNcXGluKGEsYik6XFw7IGZcJyhjKT0wJyB9LAogICAgICAgIHsgbGFiZWw6ICdNZWFuIFZhbHVlIFRoZW9yZW0nLCB0ZXg6ICdcXGV4aXN0c1xcLGNcXGluKGEsYik6XFw7IGZcJyhjKT1cXGZyYWN7ZihiKS1mKGEpfXtiLWF9JyB9CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgIHRpdGxlOiAnU2hhcGUgb2YgYSBncmFwaCcsCiAgICAgIGl0ZW1zOiBbCiAgICAgICAgeyBsYWJlbDogJ0NyaXRpY2FsIG51bWJlcnMnLCB0ZXg6ICdmXCcoYyk9MCBcXDtcXHRleHR7b3J9XFw7IGZcJyhjKVxcIFxcdGV4dHtkb2VzIG5vdCBleGlzdH0nIH0sCiAgICAgICAgeyBsYWJlbDogJ0luY3JlYXNpbmcgLyBkZWNyZWFzaW5nJywgdGV4OiAnZlwnPjAgXFxSaWdodGFycm93IFxcdGV4dHtpbmNyZWFzaW5nfSxcXHF1YWQgZlwnPDAgXFxSaWdodGFycm93IFxcdGV4dHtkZWNyZWFzaW5nfScgfSwKICAgICAgICB7IGxhYmVsOiAnRmlyc3QgZGVyaXZhdGl2ZSB0ZXN0JywgdGV4OiAnZlwnIFxcdGV4dHtjaGFuZ2VzIH0gKyBcXHRvIC0gXFxSaWdodGFycm93IFxcdGV4dHtsb2NhbCBtYXh9O1xccXVhZCAtXFx0bysgXFxSaWdodGFycm93IFxcdGV4dHtsb2NhbCBtaW59JyB9LAogICAgICAgIHsgbGFiZWw6ICdTZWNvbmQgZGVyaXZhdGl2ZSB0ZXN0JywgdGV4OiAnZlwnKGMpPTAsXFw7IGZcJ1wnKGMpPjAgXFxSaWdodGFycm93IFxcdGV4dHtsb2NhbCBtaW59O1xccXVhZCBmXCdcJyhjKTwwIFxcUmlnaHRhcnJvdyBcXHRleHR7bG9jYWwgbWF4fScgfSwKICAgICAgICB7IGxhYmVsOiAnQ29uY2F2aXR5JywgdGV4OiAnZlwnXCc+MCBcXFJpZ2h0YXJyb3cgXFx0ZXh0e2NvbmNhdmUgdXB9LFxccXVhZCBmXCdcJzwwIFxcVW1pZ2h0YXJyb3cgXFx0ZXh0e2NvbmNhdmUgZG93bn0nIH0sCiAgICAgICAgeyBsYWJlbDogJ0luZmxlY3Rpb24gcG9pbnQnLCB0ZXg6ICdmXCdcJyhjKT0wIFxcO1xcdGV4dHso b3IgRE5FKSBBTkQgY29uY2F2aXR5IGNoYW5nZXN9JyB9CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgIHRpdGxlOiAnT3B0aW1pemF0aW9uIOKAlCB0aGUgZmFzdCBhbnN3ZXJzJywKICAgICAgaXRlbXM6IFsKICAgICAgICB7IGxhYmVsOiAnU3VtIFMsIG1heCBwcm9kdWN0JywgdGV4OiAneD15PVxcZnJhY3tTfXsyfSxcXHF1YWQgUF97XFxtYXh9PVxcZnJhY3tTeezJ9fXs0fScgfSwKICAgICAgICB7IGxhYmVsOiAnUGVyaW1ldGVyIFAsIG1heCByZWN0YW5nbGUnLCB0ZXg6ICdcXHRleHR7c3F1YXJlIHdpdGggc2lkZSB9IFxcZnJhY3tQfXs0fScgfSwKICAgICAgICB7IGxhYmVsOiAnRmVuY2UgTCB3aXRoIG9uZSBzaWRlIGZyZWUnLCB0ZXg6ICd4PVxcZnJhY3tMfXsyfSxcXDsgeT1cXGZyYWN7TH17NH0sXFxxdWFkIEFfe1xcbWF4fT1cXGZyYWN7TF57Mn19ezh9JyB9LAogICAgICAgIHsgbGFiZWw6ICdCb3ggZnJvbSBhbiBzw5dzIHNoZWV0JywgdGV4OiAnVj14KHMtMngpXnsyfSxcXHF1YWQgeF97XFxtYXh9PVxcZnJhY3tzfXs2fSxcXHF1YWQgVl97XFxtYXh9PVxcZnJhY3syc157M319ezI3fScgfSwKICAgICAgICB7IGxhYmVsOiAnQ2xvc2VkIGNhbiwgZml4ZWQgVicsIHRleDogJ2g9MnIsXFxxdWFkIHI9XFxsZWZ0KFxcZnJhY3tWfXsyXFxwaX1cXHJpZ2h0KV57MS8zfScgfSwKICAgICAgICB7IGxhYmVsOiAnT3Blbi10b3AgYm94LCBmaXhlZCBWJywgdGV4OiAnUz14XnsyfStcXGZyYWN7NFZ9e3h9LFxccXVhZCB4XnszfT0yVicgfQogICAgICBdCiAgICB9LAogICAgewogICAgICB0aXRsZTogJ0FudGlkZXJpdmF0aXZlcycsCiAgICAgIGl0ZW1zOiBbCiAgICAgICAgeyBsYWJlbDogJ1Bvd2VyIHJ1bGUnLCB0ZXg6ICdcXGludCB4XntufVxcLGR4PVxcZnJhY3t4XntuKzF9fXtuKzF9K0NcXHF1YWQgKG5cXG5lcSAtMSknIH0sCiAgICAgICAgeyBsYWJlbDogJ1RoZSBzcGVjaWFsIGNhc2UnLCB0ZXg6ICdcXGludCBcXGZyYWN7MX17eH1cXCxkeD1cXGxufHh8K0MnIH0sCiAgICAgICAgeyBsYWJlbDogJ1RyaWcgKyBleHBvbmVudGlhbCcsIHRleDogJ1xcaW50IFxcc2luIHhcXCxkeD0tXFxjb3MgeCtDLFxccXVhZCBcXGludCBcXGNvcyB4XFwsZHg9XFxzaW4geCtDLFxccXVhZCBcXGludCBlXnt4fWR4PWVee3h9K0MnIH0sCiAgICAgICAgeyBsYWJlbDogJ1NlY2FudCBzcXVhcmVkJywgdGV4OiAnXFxpbnQgXFxzZWNeezJ9eFxcLGR4PVxcdGFuIHgrQycgfSwKICAgICAgICB7IGxhYmVsOiAnQ29uc3RhbnRzIGZhY3RvciBvdXQnLCB0ZXg6ICdcXGludCBrXFwsZih4KVxcLGR4PWtcXGludCBmKHgpXFwsZHgnIH0sCiAgICAgICAgeyBsYWJlbDogJ0luaXRpYWwgdmFsdWUgcHJvYmxlbScsIHRleDogJ2YoeCk9Rih4KStDLFxccXVhZCBDPWYoeF97MH0pLUYoeF97MH0pJyB9LAogICAgICAgIHsgbGFiZWw6ICdSZXdyaXRlIGZpcnN0JywgdGV4OiAnXFxzcXJ0e3h9PXheezEvMn0sXFxxdWFkIFxcZnJhY3sxfXt4XnszfX09eF57LTN9LFxccXVhZCBcXGZyYWN7eCsxfXt4fT0xK1xcZnJhY3sxfXt4fScgfQogICAgICBdCiAgICB9LAogICAgewogICAgICB0aXRsZTogIkwnSMO0cGl0YWwgYW5kIHRoZSBsaW1pdHMgd29ydGggbWVtb3JpemluZyIsCiAgICAgIGl0ZW1zOiBbCiAgICAgICAgeyBsYWJlbDogIkwnSMO0cGl0YWwncyBydWxlIiwgdGV4OiAnXFxsaW1cXGZyYWN7Zn17Z31cXDtcXGxlZnRbXFxmcmFjezB9ezB9XFx0ZXh0eyBvciB9XFxmcmFje1xcaW5mdHl9e1xcaW5mdHl9XFxyaWdodF09XFxsaW1cXGZyYWN7ZlwnfXtnXCd9JyB9LAogICAgICAgIHsgbGFiZWw6ICdUaGUgY2xhc3NpY3MgYXMgeCDihpIgMCcsIHRleDogJ1xcZnJhY3tcXHNpbiB4fXt4fVxcdG8gMSxcXHF1YWQgXFxmcmFjezEtXFxjb3MgeH17eF57Mn19XFx0b1xcZnJhYzEyLFxccXVhZCBcXGZyYWN7ZV57eH0tMX17eH1cXHRvIDEsXFxxdWFkIFxcZnJhY3tcXGxuKDEreCl9e3h9XFx0byAxJyB9LAogICAgICAgIHsgbGFiZWw6ICdHcm93dGggb3JkZXIgYXMgeCDihpIg4oieJywgdGV4OiAnXFxsbiB4IFxcbGwgeF57cH0gXFxsbCBlXnt4fScgfSwKICAgICAgICB7IGxhYmVsOiAnUmV3cml0ZXMgZm9yIG9kZCBmb3JtcycsIHRleDogJzBcXGNkb3RcXGluZnR5OlxcOyBmZz1cXGZyYWN7Zn17MS9nfTtcXHFxdWFkIFxcaW5mdHktXFxpbmZ0eTpcXDsgXFx0ZXh0e2NvbW1vbiBkZW5vbWluYXRvciBvciBjb25qdWdhdGV9JyB9CiAgICAgIF0KICAgIH0KICBdOwp9KSh3aW5kb3cpOwo=
+/* The two-minute reference sheet. */
+(function (global) {
+  'use strict';
+
+  global.FORMULAS = [
+    {
+      title: 'Derivative rules you will actually use',
+      items: [
+        { label: 'Power rule', tex: '\\frac{d}{dx}x^{n}=nx^{n-1}' },
+        { label: 'Chain rule', tex: '\\frac{d}{dx}f(g(x))=f\'(g(x))\\,g\'(x)' },
+        { label: 'Product', tex: '(uv)\'=u\'v+uv\'' },
+        { label: 'Quotient', tex: '\\left(\\frac{u}{v}\\right)\'=\\frac{u\'v-uv\'}{v^{2}}' },
+        { label: 'The three you forget', tex: '\\frac{d}{dx}\\sin x=\\cos x,\\quad \\frac{d}{dx}\\cos x=-\\sin x,\\quad \\frac{d}{dx}\\ln x=\\frac{1}{x}' },
+        { label: 'Exponential', tex: '\\frac{d}{dx}e^{x}=e^{x},\\qquad \\frac{d}{dx}e^{kx}=ke^{kx}' },
+        { label: 'Trig extras', tex: '\\frac{d}{dx}\\tan x=\\sec^{2}x,\\quad \\frac{d}{dx}\\sec x=\\sec x\\tan x' }
+      ]
+    },
+    {
+      title: 'Related rates — the relations',
+      items: [
+        { label: 'Circle', tex: 'A=\\pi r^{2}\\;\\Rightarrow\\;\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}' },
+        { label: 'Sphere', tex: 'V=\\frac{4}{3}\\pi r^{3}\\;\\Rightarrow\\;\\frac{dV}{dt}=4\\pi r^{2}\\frac{dr}{dt}' },
+        { label: 'Cube / square', tex: 'V=s^{3}\\Rightarrow \\frac{dV}{dt}=3s^{2}\\frac{ds}{dt},\\quad A=s^{2}\\Rightarrow\\frac{dA}{dt}=2s\\frac{ds}{dt}' },
+        { label: 'Right triangle (constant hypotenuse)', tex: 'x^{2}+y^{2}=c^{2}\\;\\Rightarrow\\;x\\frac{dx}{dt}+y\\frac{dy}{dt}=0' },
+        { label: 'Cone (similar triangles)', tex: '\\frac{r}{h}=\\frac{R}{H},\\quad V=\\frac{\\pi}{3}r^{2}h=\\frac{\\pi R^{2}}{3H^{2}}h^{3}' },
+        { label: 'Cylinder', tex: 'V=\\pi r^{2}h' }
+      ]
+    },
+    {
+      title: 'Extrema, Rolle, Mean Value Theorem',
+      items: [
+        { label: 'Extreme Value Theorem', tex: 'f \\text{ continuous on } [a,b] \\;\\Rightarrow\\; \\text{absolute max and min exist}' },
+        { label: 'Candidates for absolute extrema', tex: '\\text{critical points in } (a,b) \\;+\\; \\text{endpoints } a,\\,b' },
+        { label: 'Rolle', tex: 'f(a)=f(b) \\;\\Rightarrow\\; \\exists\\,c\\in(a,b):\\; f\'(c)=0' },
+        { label: 'Mean Value Theorem', tex: '\\exists\\,c\\in(a,b):\\; f\'(c)=\\frac{f(b)-f(a)}{b-a}' }
+      ]
+    },
+    {
+      title: 'Shape of a graph',
+      items: [
+        { label: 'Critical numbers', tex: 'f\'(c)=0 \\;\\text{or}\\; f\'(c)\\ \\text{does not exist}' },
+        { label: 'Increasing / decreasing', tex: 'f\'>0 \\Rightarrow \\text{increasing},\\quad f\'<0 \\Rightarrow \\text{decreasing}' },
+        { label: 'First derivative test', tex: 'f\' \\text{changes } + \\to - \\Rightarrow \\text{local max};\\quad -\\to+ \\Rightarrow \\text{local min}' },
+        { label: 'Second derivative test', tex: 'f\'(c)=0,\\; f\'\'(c)>0 \\Rightarrow \\text{local min};\\quad f\'\'(c)<0 \\Rightarrow \\text{local max}' },
+        { label: 'Concavity', tex: 'f\'\'>0 \\Rightarrow \\text{concave up},\\quad f\'\'<0 \\Rightarrow \\text{concave down}' },
+        { label: 'Inflection point', tex: 'f\'\'(c)=0 \\;\\text{(or DNE) AND concavity changes}' }
+      ]
+    },
+    {
+      title: 'Optimization — the fast answers',
+      items: [
+        { label: 'Sum S, max product', tex: 'x=y=\\frac{S}{2},\\quad P_{\\max}=\\frac{S^{2}}{4}' },
+        { label: 'Perimeter P, max rectangle', tex: '\\text{square with side } \\frac{P}{4}' },
+        { label: 'Fence L with one side free', tex: 'x=\\frac{L}{2},\\; y=\\frac{L}{4},\\quad A_{\\max}=\\frac{L^{2}}{8}' },
+        { label: 'Box from an s×s sheet', tex: 'V=x(s-2x)^{2},\\quad x_{\\max}=\\frac{s}{6},\\quad V_{\\max}=\\frac{2s^{3}}{27}' },
+        { label: 'Closed can, fixed V', tex: 'h=2r,\\quad r=\\left(\\frac{V}{2\\pi}\\right)^{1/3}' },
+        { label: 'Open-top box, fixed V', tex: 'S=x^{2}+\\frac{4V}{x},\\quad x^{3}=2V' }
+      ]
+    },
+    {
+      title: 'Antiderivatives',
+      items: [
+        { label: 'Power rule', tex: '\\int x^{n}\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad (n\\neq -1)' },
+        { label: 'The special case', tex: '\\int \\frac{1}{x}\\,dx=\\ln|x|+C' },
+        { label: 'Trig + exponential', tex: '\\int \\sin x\\,dx=-\\cos x+C,\\quad \\int \\cos x\\,dx=\\sin x+C,\\quad \\int e^{x}dx=e^{x}+C' },
+        { label: 'Secant squared', tex: '\\int \\sec^{2}x\\,dx=\\tan x+C' },
+        { label: 'Constants factor out', tex: '\\int k\\,f(x)\\,dx=k\\int f(x)\\,dx' },
+        { label: 'Initial value problem', tex: 'f(x)=F(x)+C,\\quad C=f(x_{0})-F(x_{0})' },
+        { label: 'Rewrite first', tex: '\\sqrt{x}=x^{1/2},\\quad \\frac{1}{x^{3}}=x^{-3},\\quad \\frac{x+1}{x}=1+\\frac{1}{x}' }
+      ]
+    },
+    {
+      title: "L'Hôpital and the limits worth memorizing",
+      items: [
+        { label: "L'Hôpital's rule", tex: '\\lim\\frac{f}{g}\\;\\left[\\frac{0}{0}\\text{ or }\\frac{\\infty}{\\infty}\\right]=\\lim\\frac{f\'}{g\'}' },
+        { label: 'The classics as x → 0', tex: '\\frac{\\sin x}{x}\\to 1,\\quad \\frac{1-\\cos x}{x^{2}}\\to\\frac12,\\quad \\frac{e^{x}-1}{x}\\to 1,\\quad \\frac{\\ln(1+x)}{x}\\to 1' },
+        { label: 'Growth order as x → ∞', tex: '\\ln x \\ll x^{p} \\ll e^{x}' },
+        { label: 'Rewrites for odd forms', tex: '0\\cdot\\infty:\\; fg=\\frac{f}{1/g};\\qquad \\infty-\\infty:\\; \\text{common denominator or conjugate}' }
+      ]
+    }
+  ];
+})(window);
