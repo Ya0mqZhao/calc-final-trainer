@@ -89,7 +89,7 @@
   /* ---------- problem-building helpers ---------- */
 
   var Q = {
-    /* one solution step: short title, optional LaTeX, why is it legal/useful */
+    /* one solution step: short title, optional LaTeX, why it is legal/useful */
     step: function (title, tex, why) {
       return { title: title, tex: tex || '', why: why || '' };
     }
