@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0f14">
+<title>Calc 1 Cram — final exam, the night beforewotitle>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar" id="topbar">
+      <button class="topbar__back" id="backBtn" type="button" aria-label="Go back" hidden>‹</button>
+      <div class="topbar__title" id="topTitle">Calc 1 Cram</div>
+      <div class="topbar__right" id="topRight"></div>
+    </header>
+    <main class="view" id="view" aria-live="polite"></main>
+  </div>
+
+  <noscript>This app needs JavaScript — it is a static page, nothing is sent anywhere.</noscript>
+
+  <!-- KaTeX from CDN. If it never loads, js/lib/tex.js falls back to plain text math. -->
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"
+          onerror="window.__katexFailed = true"></script>
+
+  <script defer src="js/lib/util.js"></script>
+  <script defer src="js/lib/tex.js"></script>
+  <script defer src="js/lib/math.js"></script>
+  <script defer src="js/lib/state.js"></script>
+  <script defer src="js/formulas.js"></script>
+
+  <script defer src="js/topics/related-rates.js"></script>
+  <script defer src="js/topics/extrema-mvt.js"></script>
+  <script defer src="js/topics/curve-sketching.js"></script>
+  <script defer src="js/topics/optimization.js"></script>
+  <script defer src="js/topics/antiderivatives.js"></script>
+  <script defer src="js/topics/lhopital.js"></script>
+
+  <script defer src="js/app.js"></script>
+</body>
+</html>
