@@ -120,6 +120,91 @@ p { margin: 0; }
   margin-bottom: 6px;
 }
 .hero__sub { color: var(--muted); font-size: 15px; margin-top: 6px; }
+.hero__how { color: var(--dim); font-size: 13.5px; margin-top: 8px; }
+
+/* ---------- Delta, the mascot (inline SVG, no image files) ---------- */
+
+.mascot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mascot__art-wrap { flex: 0 0 auto; display: grid; place-items: center; }
+
+.mascot__art {
+  display: block;
+  width: 54px;
+  height: 54px;
+  animation: mascot-bob 4.5s ease-in-out infinite;
+}
+
+.mascot__eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mascot-blink 6s infinite;
+}
+
+.mascot__bubble {
+  position: relative;
+  min-width: 0;
+  max-width: 52ch;
+  padding: 9px 12px;
+  border: 1px solid #1d3b3d;
+  border-radius: 14px;
+  background: #0e1a21;
+}
+
+.mascot__bubble::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  transform: translateY(-50%) rotate(45deg);
+  background: #0e1a21;
+  border-left: 1px solid #1d3b3d;
+  border-bottom: 1px solid #1d3b3d;
+}
+
+.mascot__name {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+
+.mascot__tip { font-size: 14.5px; line-height: 1.4; color: #d5deea; }
+
+.mascot--sm { margin-top: 0; }
+.mascot--sm .mascot__art { width: 40px; height: 40px; }
+.mascot--sm .mascot__tip { font-size: 13.5px; }
+
+.mascot-strip { margin-bottom: 4px; }
+
+@keyframes mascot-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes mascot-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.15); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascot__art,
+  .mascot__eye { animation: none; }
+  .bar__fill,
+  .btn,
+  .topic,
+  .tabs__btn,
+  .key { transition: none; }
+}
 
 /* ---------- cards ---------- */
 
@@ -384,7 +469,14 @@ ul.bullets li::marker { color: var(--accent); }
   max-width: 100%;
   padding: 6px 0;
   -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #2a3846 transparent;
 }
+
+/* a wide formula scrolls sideways, but with a quiet bar instead of the OS one */
+.math-block::-webkit-scrollbar { height: 6px; }
+.math-block::-webkit-scrollbar-track { background: transparent; }
+.math-block::-webkit-scrollbar-thumb { background: #2a3846; border-radius: 99px; }
 
 .math-inline { white-space: nowrap; }
 
@@ -439,12 +531,10 @@ ul.bullets li::marker { color: var(--accent); }
 
 .keys {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  overflow-x: auto;
-  scrollbar-width: none;
   padding-bottom: 2px;
 }
-.keys::-webkit-scrollbar { display: none; }
 
 .key {
   flex: 0 0 auto;
@@ -577,6 +667,11 @@ ul.bullets li::marker { color: var(--accent); }
 
 .loading { color: var(--muted); padding: 32px 0; text-align: center; }
 
+@media (max-width: 480px) {
+  /* a touch smaller so fewer formulas need a sideways swipe */
+  .math-block { font-size: 0.95em; }
+}
+
 @media (min-width: 640px) {
   h1 { font-size: 30px; }
   .view { padding-top: 20px; }
@@ -613,6 +708,10 @@ ul.bullets li::marker { color: var(--accent); }
 
   .hero { padding-top: 10px; }
   .hero__sub { font-size: 16px; }
+
+  .mascot__art { width: 62px; height: 62px; }
+  .mascot__tip { font-size: 15.5px; }
+  .mascot--sm .mascot__art { width: 44px; height: 44px; }
 
   .card { padding: 18px 20px; }
 
@@ -656,7 +755,8 @@ ul.bullets li::marker { color: var(--accent); }
     gap: 16px;
     align-items: start;
   }
-  .tab-tricks > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .tab-tricks > .mascot-strip { grid-column: 1 / -1; }
+  .tab-tricks > .card:last-child { grid-column: 1 / -1; }
 
   /* grid items will not shrink below their content unless we say so */
   .home > *,
