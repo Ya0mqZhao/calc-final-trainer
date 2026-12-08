@@ -1,1 +1,417 @@
-LyogQW5zd2VyIGNoZWNraW5nLiBFdmVyeSBhbnN3ZXIgaXMgdmVyaWZpZWQgYnkgZXZhbHVhdGluZyB0aGUgc3R1ZGVudCdzIGlucHV0LAogICBuZXZlciBieSBjb21wYXJpbmcgc3RyaW5ncy4gU3VwcG9ydHM6CiAgICAgeyBraW5kOiAnbnVtYmVyJywgICB2YWx1ZTogMTIuNSwgdG9sPyB9CiAgICAgeyBraW5kOiAnZXhwcicsICAgICB2YXJpYWJsZTogJ3gnLCBmOiBmdW5jdGlvbiwgY29uc3RhbnRUb2w6IHRydWV8ZmFsc2UsIGRvbWFpbiB9CiAgICAgeyBraW5kOiAnaW50ZXJ2YWwnLCBpbnRlcnZhbHM6IFt7bG8sIGhpfV0gZnQoqLwooZnVuY3Rpb24gKGdsb2JhbCkgewogICd1c2Ugc3RyaWN0JzsKCiAgLyogLS0tLS0tLS0tLS0tLS0tLSB0b2tlbml6ZXIgLS0tLS0tLS0tLS0tLS0tLSAqLwoKICB2YXIgRlVOQ1MgPSB7CiAgICBzaW46IE1hdGguc2luLCBjb3M6IE1hdGguY29zLCB0YW46IE1hdGgudGFuLAogICAgY290OiBmdW5jdGlvbiAoeCkgeyByZXR1cm4gMSAvIE1hdGgudGFuKHgpOyB9LAogICAgc2VjOiBmdW5jdGlvbiAoeCkgeyByZXR1cm4gMSAvIE1hdGguY29zKHgpOyB9LAogICAgY3NjOiBmdW5jdGlvbiAoeCkgeyByZXR1cm4gMSAvIE1hdGguc2luKHgpOyB9LAogICAgYXNpbjogTWF0aC5hc2luLCBhcmNzaW46IE1hdGguYXNpbiwKICAgIGFjb3M6IE1hdGguYWNvcywgYXJjY29zOiBNYXRoLmFjb3MsCiAgICBhdGFuOiBNYXRoLmF0YW4sIGFyY3RhbjogTWF0aC5hdGFuLAogICAgc2luaDogTWF0aC5zaW5oLCBjb3NoOiBNYXRoLmNvc2gsIHRhbmg6IE1hdGgudGFuaCwKICAgIGxuOiBNYXRoLmxvZywgbG9nOiBNYXRoLmxvZywKICAgIHNxcnQ6IE1hdGguc3FydCwgZXhwOiBNYXRoLmV4cCwgYWJzOiBNYXRoLmFicwogIH07CgogIHZhciBDT05TVFMgPSB7IHBpOiBNYXRoLlBJLCBlOiBNYXRoLkUgfTsKCiAgZnVuY3Rpb24gbm9ybWFsaXplKHNyYykgewogICAgcmV0dXJuIFN0cmluZyhzcmMpCiAgICAgIC5yZXBsYWNlKC9cdTIyMTJ8XHUyMDEzfFx1MjAxNC9nLCAnLScpCiAgICAgIC5yZXBsYWNlKC9bXHUwMGQ3XHUwMGI3XHUyMDIyXS9nLCAnKicpCiAgICAgIC5yZXBsYWNlKC9cdTAwZjcvZywgJy8nKQogICAgICAucmVwbGFjZSgvXHUwM2MwL2csICdwaScpCiAgICAgIC5yZXBsYWNlKC9cdTIyMWUvZywgJ0luZmluaXR5JykKICAgICAgLnJlcGxhY2UoL1x1MjIxYS9nLCAnc3FydCcpCiAgICAgIC5yZXBsYWNlKC9cYmxuXCgvZ2ksICdsbignKQogICAgICAvLyBzdHJpcCBhIGxlYWRpbmcgInggPSIgLyAieSA9IiAvICJmKHgpID0iCiAgICAgIC5yZXBsYWNlKC9eXHMqKD86eXxmXHMqXChccypbYS16QS1aXVxzKlwpfFthLXpBLVpdKVxzKj1ccyovLCAnJyk7CiAgfQoKICBmdW5jdGlvbiB0b2tlbml6ZShzcmMpIHsKICAgIHZhciBzID0gbm9ybWFsaXplKHNyYyk7CiAgICB2YXIgb3V0ID0gW107CiAgICB2YXIgaSA9IDA7CiAgICB3aGlsZSAoaSA8IHMubGVuZ3RoKSB7CiAgICAgIHZhciBjaCA9IHNbaV07CiAgICAgIGlmICgvXHMvLnRlc3QoY2gpKSB7IGkrKzsgY29udGludWU7IH0KCiAgICAgIGlmICgvWzAtOS5dLy50ZXN0KGNoKSkgewogICAgICAgIHZhciBzdGFydCA9IGk7CiAgICAgICAgdmFyIGRvdHMgPSAwOwogICAgICAgIHdoaWxlIChpIDwgcy5sZW5ndGggJiYgL1swLTkuXS8udGVzdChzW2ldKSkgewogICAgICAgICAgaWYgKHNbaV0gPT09ICcuJykgZG90cysrOwogICAgICAgICAgaSsrOwogICAgICAgIH0KICAgICAgICB2YXIgdGV4dCA9IHMuc2xpY2Uoc3RhcnQsIGkpOwogICAgICAgIGlmIChkb3RzID4gMSkgdGhyb3cgbmV3IEVycm9yKCdiYWQgbnVtYmVyJyk7CiAgICAgICAgb3V0LnB1c2goeyB0eXBlOiAnbnVtJywgdjogcGFyc2VGbG9hdCh0ZXh0KSB9KTsKICAgICAgICBjb250aW51ZTsKICAgICAgfQoKICAgICAgaWYgKC9bYS16QS1aXS8udGVzdChjaCkpIHsKICAgICAgICB2YXIgc3QgPSBpOwogICAgICAgIHdoaWxlIChpIDwgcy5sZW5ndGggJiYgL1thLXpBLVpdLy50ZXN0KHNbaV0pKSBpKys7CiAgICAgICAgb3V0LnB1c2goeyB0eXBlOiAnaWRlbnQnLCB2OiBzLnNsaWNlKHN0LCBpKS50b0xvd2VyQ2FzZSgpIH0pOwogICAgICAgIGNvbnRpbnVlOwogICAgICB9CgogICAgICBpZiAoJystKi9eKCksJy5pbmRleE9mKGNoKSAhPT0gLTEpIHsKICAgICAgICBvdXQucHVzaCh7IHR5cGU6ICdvcCcsIHY6IGNoIH0pOwogICAgICAgIGkrKzsKICAgICAgICBjb250aW51ZTsKICAgICAgfQoKICAgICAgdGhyb3cgbmV3IEVycm9yKCd1bmV4cGVjdGVkIGNoYXJhY3RlciAiJyArIGNoICsgJyInKTsKICAgIH0KICAgIGlmICghb3V0Lmxlbmd0aCkgdGhyb3cgbmV3IEVycm9yKCdlbXB0eScpOwogICAgcmV0dXJuIG91dDsKICB9CgogIC8qIEluc2VydCBpbXBsaWNpdCBtdWx0aXBsaWNhdGlvbjogMngsIDMoeCsxKSwgeCBzaW4oeCksIDJwaSAqLwogIGZ1bmN0aW9uIHdpdGhJbXBsaWNpdCh0b2tlbnMpIHsKICAgIHZhciBvdXQgPSBbXTsKICAgIGZvciAodmFyIGkgPSAwOyBpIDwgdG9rZW5zLmxlbmd0aDsgaSsrKSB7CiAgICAgIHZhciB0ID0gdG9rZW5zW2ldOwogICAgICB2YXIgcHJldiA9IG91dFtvdXQubGVuZ3RoIC0gMV07CiAgICAgIGlmIChwcmV2KSB7CiAgICAgICAgdmFyIHByZXZFbmRzID0gcHJldi50eXBlID09PSAnbnVtJyB8fCBwcmV2LnR5cGUgPT09ICdpZGVudCcgfHwgcHJldi52ID09PSAnKSc7CiAgICAgICAgdmFyIG5leHRTdGFydHMgPSB0LnR5cGUgPT09ICdudW0nIHx8IHQudHlwZSA9PT0gJ2lkZW50JyB8fCB0LnYgPT09ICcoJzsKICAgICAgICBpZiAocHJldkVuZHMgJiYgbmV4dFN0YXJ0cykgewogICAgICAgICAgLy8gInNxcnQoIiBpcyBhIGNhbGwsIG5vdCBzcXJ0ICogKAogICAgICAgICAgdmFyIGlzRnVuY0NhbGwgPSBwcmV2LnR5cGUgPT09ICdpZGVudCcgJiYgRlVOQ1NbcHJldi52XSAmJiB0LnYgPT09ICcoJzsKICAgICAgICAgIGlmICghaXNGdW5jQ2FsbCkgb3V0LnB1c2goeyB0eXBlOiAnb3AnLCB2OiAnKicgfSk7CiAgICAgICAgfQogICAgICB9CiAgICAgIG91dC5wdXNoKHQpOwogICAgfQogICAgcmV0dXJuIG91dDsKICB9CgogIC8qIC0tLS0tLS0tLS0tLS0tLS0gcGFyc2VyIC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgZnVuY3Rpb24gcGFyc2Uoc3JjKSB7CiAgICB2YXIgdG9rcyA9IHdpdGhJbXBsaWNpdCh0b2tlbml6ZShzcmMpKTsKICAgIHZhciBwb3MgPSAwOwoKICAgIGZ1bmN0aW9uIHBlZWsoKSB7IHJldHVybiB0b2tzW3Bvc107IH0gICAgZnVuY3Rpb24gbmV4dCgpIHsgcmV0dXJuIHRva3NbcG9zKytdOyB9CiAgICBmdW5jdGlvbiBleHBlY3QodikgewogICAgICB2YXIgdCA9IG5leHQoKTsKICAgICAgaWYgKCF0IHx8IHQudiAhPT0gdikgdGhyb3cgbmV3IEVycm9yKCdleHBlY3RlZCAnICsgdik7CiAgICAgIHJldHVybiB0OwogICAgfQoKICAgIGZ1bmN0aW9uIGV4cHIoKSB7CiAgICAgIHZhciBub2RlID0gdGVybSgpOwogICAgICB3aGlsZSAocGVlaygpICYmIChwZWVrKCkudiA9PT0gJysnIHx8IHBlZWsoKS52ID09PSAnLScpKSB7CiAgICAgICAgdmFyIG9wID0gbmV4dCgpLnY7CiAgICAgICAgbm9kZSA9IHsgdDogJ2JpbicsIG9wOiBvcCwgYTogbm9kZSwgYjogdGVybSgpIH07CiAgICAgIH0KICAgICAgcmV0dXJuIG5vZGU7CiAgICB9CgogICAgZnVuY3Rpb24gdGVybSgpIHsKICAgICAgdmFyIG5vZGUgPSB1bmFyeSgpOwogICAgICB3aGlsZSAocGVlaygpICYmIChwZWVrKCkudiA9PT0gJyonIHx8IHBlZWsoKS52ID09PSAnLycpKSB7CiAgICAgICAgdmFyIG9wID0gbmV4dCgpLnY7CiAgICAgICAgbm9kZSA9IHsgdDogJ2JpbicsIG9wOiBvcCwgYTogbm9kZSwgYjogdW5hcnkoKSB9OwogICAgICB9CiAgICAgIHJldHVybiBub2RlOwogICAgfQoKICAgIGZ1bmN0aW9uIHVuYXJ5KCkgewogICAgICB2YXIgdCA9IHBlZWsoKTsKICAgICAgaWYgKHQgJiYgdC52ID09PSAnLScpIHsgbmV4dCgpOyByZXR1cm4geyB0OiAnbmVnJywgYTogdW5hcnkoKSB9OyB9CiAgICAgIGlmICh0ICYmIHQudiA9PT0gJysnKSB7IG5leHQoKTsgcmV0dXJuIHVuYXJ5KCk7IH0KICAgICAgcmV0dXJuIHBvd2VyKCk7CiAgICB9CgogICAgZnVuY3Rpb24gcG93ZXIoKSB7CiAgICAgIHZhciBiYXNlID0gYXRvbSgpOwogICAgICBpZiAocGVlaygpICYmIHBlZWsoKS52ID09PSAnXicpIHsKICAgICAgICBuZXh0KCk7CiAgICAgICAgcmV0dXJuIHsgdDogJ2JpbicsIG9wOiAnXicsIGE6IGJhc2UsIGI6IHVuYXJ5KCkgfTsKICAgICAgfQogICAgICByZXR1cm4gYmFzZTsKICAgIH0KCiAgICBmdW5jdGlvbiBhdG9tKCkgewogICAgICB2YXIgdCA9IG5leHQoKTsKICAgICAgaWYgKCF0KSB0aHJvdyBuZXcgRXJyb3IoJ3VuZXhwZWN0ZWQgZW5kJyk7CiAgICAgIGlmICh0LnR5cGUgPT09ICdudW0nKSByZXR1cm4geyB0OiAnbnVtJywgdjogdC52IH07CiAgICAgIGlmICh0LnYgPT09ICcoJykgewogICAgICAgIHZhciBpbm5lciA9IGV4cHIoKTsKICAgICAgICBleHBlY3QoJyknKTsKICAgICAgICByZXR1cm4gaW5uZXI7CiAgICAgIH0KICAgICAgaWYgKHQudHlwZSA9PT0gJ2lkZW50JykgewogICAgICAgIHZhciBuYW1lID0gdC52OwogICAgICAgIGlmIChGVU5DU1tuYW1lXSAmJiBwZWVrKCkgJiYgcGVlaygpLnYgPT09ICcoJykgewogICAgICAgICAgbmV4dCgpOwogICAgICAgICAgdmFyIGFyZyA9IGV4cHIoKTsKICAgICAgICAgIGV4cGVjdCgnKScpOwogICAgICAgICAgcmV0dXJuIHsgdDogJ2NhbGwnLCBuYW1lOiBuYW1lLCBhOiBhcmcgfTsKICAgICAgICB9CiAgICAgICAgaWYgKENPTlNUU1tuYW1lXSAhPSBudWxsKSByZXR1cm4geyB0OiAnbnVtJywgdjogQ09OU1RTW25hbWVdIH07CiAgICAgICAgaWYgKC9eW2EteiRkLy50ZXN0KG5hbWUpKSByZXR1cm4geyB0OiAndmFyJywgbmFtZTogbmFtZSB9OwogICAgICAgIHRocm93IG5ldyBFcnJvcigndW5rbm93biBuYW1lICInICsgbmFtZSArICciJyk7CiAgICAgIH0KICAgICAgdGhyb3cgbmV3IEVycm9yKCd1bmV4cGVjdGVkICInICsgdC52ICsgJyInKTsKICAgIH0KCiAgICB2YXIgbm9kZSA9IGV4cHIoKTsKICAgIGlmIChwb3MgPCB0b2tzLmxlbmd0aCkgdGhyb3cgbmV3IEVycm9yKCd1bmV4cGVjdGVkICInICsgdG9rc1twb3NdLnYgKyAnIicpOwogICAgcmV0dXJuIG5vZGU7CiAgfQoKICBmdW5jdGlvbiBldmFsdWF0ZShub2RlLCBlbnYpIHsKICAgIHN3aXRjaCAobm9kZS50KSB7CiAgICAgIGNhc2UgJ251bSc6IHJldHVybiBub2RlLnY7CiAgICAgIGNhc2UgJ3Zhcic6CiAgICAgICAgaWYgKE9iamVjdC5wcm90b3R5cGUuaGFzT3duUHJvcGVydHkuY2FsbChlbnYsIG5vZGUubmFtZSkpIHJldHVybiBlbnZbbm9kZS5uYW1lXTsKICAgICAgICAvLyB1bmtub3duIHNpbmdsZSBsZXR0ZXI6IHRyZWF0IGl0IGFzIHRoZSBwcm9ibGVtJ3MgdmFyaWFibGUgKGZvcmdpdmluZykKICAgICAgICBpZiAoZW52Ll9fYW55ID09PSB0cnVlKSByZXR1cm4gZW52Ll9fdmFsdWU7CiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCd1bmtub3duIHZhcmlhYmxlJyk7CiAgICAgIGNhc2UgJ25lZycsIHJldHVybiAtZXZhbHVhdGUobm9kZS5hLCBlbnYpOwogICAgICBjYXNlICdjYWxsJzogcmV0dXJuIEZVTkNTW25vZGUubmFtZV0oZXZhbHVhdGUobm9kZS5hLCBlbnYpKTsKICAgICAgY2FzZSAnYmluJzogewogICAgICAgIHZhciBhID0gZXZhbHVhdGUobm9kZS5hLCBlbnYpOwogICAgICAgIHZhciBiID0gZXZhbHVhdGUobm9kZS5iLCBlbnYpOwogICAgICAgIHN3aXRjaCAobm9kZS5vcCkgewogICAgICAgICAgY2FzZSAnKyc6IHJldHVybiBhICsgYjsKICAgICAgICAgIGNhc2UgJy0nOiByZXR1cm4gYSAtIGI7CiAgICAgICAgICBjYXNlICcqJzogcmV0dXJuIGEgKiBiOwogICAgICAgICAgY2FzZSAnLyc6IHJldHVybiBhIC8gYjsKICAgICAgICAgIGNhc2UgJ14nOiByZXR1cm4gTWF0aC5wb3coYSwgYik7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICB0aHJvdyBuZXcgRXJyb3IoJ2JhZCBub2RlJyk7CiAgfQoKICAvKiBSZW1vdmUgYSB0cmFpbGluZyAiKyBDIiBzbyB0aGUgY29uc3RhbnQgb2YgaW50ZWdyYXRpb24gaXMgb3B0aW9uYWwuICovCiAgZnVuY3Rpb24gc3RyaXBDb25zdGFudChzKSB7CiAgICByZXR1cm4gU3RyaW5nKHMpCiAgICAgIC5yZXBsYWNlKC9ccypcK1xzKltjQ2tLXVxzKiQvLCAnJykKICAgICAgLnJlcGxhY2UoL1xzKlwrXHMqW2NDXVswLTldXHMqJC8sICcnKQogICAgICAudHJpbSgpOwogIH0KCiAgLyogLS0tLS0tLS0tLS0tLS0tLSB0b2xlcmFuY2VzIC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgZnVuY3Rpb24gY2xvc2VFbm91Z2goYSwgYikgewogICAgcmV0dXJuIE1hdGguYWJzKGEgLSBiKSA8PSAzZS0zICogTWF0aC5tYXgoMSwgTWF0aC5hYnMoYSksIE1hdGguYWJzKGIpKTsKICB9CgogIGZ1bmN0aW9uIHRvbGVyYW5jZUZvcihzcGVjKSB7CiAgICBpZiAoc3BlYy50b2wgIT0gbnVsbCkgcmV0dXJuIHNwZWMudG9sOwogICAgcmV0dXJuIE1hdGgubWF4KDAuMDEsIE1hdGguYWJzKHNwZWMudmFsdWUpICogMC4wMDUpOwogIH0KCiAgLyogLS0tLS0tLS0tLS0tLS0tLSBudW1iZXIgYW5zd2VycyAtLS0tLS0tLS0tLS0tLS0tICovCgogIGZ1bmN0aW9uIGNoZWNrTnVtYmVyKHRleHQsIHNwZWMpIHsKICAgIHZhciB2YWw7CiAgICB0cnkgewogICAgICB2YWwgPSBldmFsdWF0ZShwYXJzZShzdHJpcENvbnN0YW50KHRleHQpKSwge30pOwogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgaW52YWxpZDogdHJ1ZSB9OwogICAgfQogICAgaWYgKHR5cGVvZiB2YWwgIT09ICdudW1iZXInIHx8ICFpc0Zpbml0ZSh2YWwpKSByZXR1cm4geyBvazogZmFsc2UsIGludmFsaWQ6IHRydWUgfTsKICAgIHJldHVybiB7IG9rOiBNYXRoLmFicyh2YWwgLSBzcGVjLnZhbHVlKSA8PSB0b2xlcmFuY2VGb3Ioc3BlYykgfTsKICB9CgogIC8qIC0tLS0tLS0tLS0tLS0tLS0gZXhwcmVzc2lvbiBhbnN3ZXJzIC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgdmFyIFNBTVBMRVNfUE9TSVRJVkUgPSBbMC4zMSwgMC40NywgMC42OCwgMC45MywgMS4yOSwgMS40MSwgMi4xMywgMi43MV07CiAgdmFyIFNBTVBMRVNfQUxMID0gWy0yLjM3LCAtMS43OSwgLTEuMTMsIC0wLjUzLCAwLjM3LCAwLjcxLCAxLjE5LCAxLjczLCAyLjI5XTsKCiAgZnVuY3Rpb24gY2hlY2tFeHByKHRleHQsIHNwZWMpIHsKICAgIHZhciB2YXJpYWJsZSA9IHNwZWMudmFyaWFibGUgfHwgJ3gnOwogICAgdmFyIGJvZHkgPSBzdHJpcENvbnN0YW50KHRleHQpCiAgICAgIC5yZXBsYWNlKC9eXHMqeVxzKj1ccyovLCAnJykKICAgICAgLnJlcGxhY2UoL15ccypmXHMqXChccypbYS16QS1aXVxzKlwpXHMqPVxzKi8sICcnKTsKCiAgICB2YXIgYXN0OwogICAgdHJ5IHsKICAgICAgYXN0ID0gcGFyc2UoYm9keSk7CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBpbnZhbGlkOiB0cnVlIH07CiAgICB9CgogICAgZnVuY3Rpb24gbWluZSh2KSB7CiAgICAgIHJldHVybiBldmFsdWF0ZShhc3QsIHsgX19hbnk6IHRydWUsIF9fdmFsdWU6IHYsIHg6IHYsIHQ6IHYgfSk7CiAgICB9CgogICAgdmFyIHB0cyA9IChzcGVjLmRvbWFpbiA9PT0gJ3Bvc2l0aXZlJykgPyBTQU1QTEVTX1BPU0lUSVZFIDogU0FNUExFU19BTEw7CiAgICB2YXIgcGFpcnMgPSBbXTsKICAgIGZvciAodmFyIGkgPSAwOyBpIDwgcHRzLmxlbmd0aDsgaSsrKSB7CiAgICAgIHZhciB4ID0gcHRzW2ldOwogICAgICB2YXIgYSwgYjsKICAgICAgdHJ5IHsKICAgICAgICBhID0gbWluZSh4KTsKICAgICAgICBiID0gc3BlYy5mKHgpOwogICAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgICBjb250aW51ZTsKICAgICAgfQogICAgICBpZiAoIWlzRmluaXRlKGEpIHx8ICFpc0Zpbml0ZShiKSkgY29udGludWU7CiAgICAgIHBhaXJzLnB1c2goeyB4OiB4LCBhOiBhLCBiOiBiIH0pOwogICAgfQoKICAgIGlmIChwYWlycy5sZW5ndGggPCAzKSByZXR1cm4geyBvazogZmFsc2UsIGludmFsaWQ6IHRydWUsIGRvbWFpbjogdHJ1ZSB9OwoKICAgIGlmIChzcGVjLmNvbnN0YW50VG9sKSB7CiAgICAgIC8vIGNvbXBhcmUgZGlmZmVyZW5jZXMsIHdoaWNoIGlnbm9yZXMgYW55IGFkZGVkIGNvbnN0YW50CiAgICAgIHZhciBvayA9IHRydWU7CiAgICAgIGZvciAodmFyIGogPSAxOyBqIDwgcGFpcnMubGVuZ3RoOyBqKyspIHsKICAgICAgICB2YXIgZGEgPSBwYWlyc1tqXS5hIC0gcGFpcnNbMF0uYTsKICAgICAgICB2YXIgZGIgPSBwYWlyc1tqXS5iIC0gcGFpcnNbMF0uYjsKICAgICAgICBpZiAoIWNsb3NlRW5vdWdoKGRhLCBkYikpIHsgb2sgPSBmYWxzZTsgYnJlYWs7IH0KICAgICAgfQogICAgICByZXR1cm4geyBvazogb2sgfTsKICAgIH0KCiAgICBmb3IgKHZhciBrID0gMDsgayA8IHBhaXJzLmxlbmd0aDsgaysrKSB7CiAgICAgIGlmICghY2xvc2VFbm91Z2gocGFpcnNba10uYSwgcGFpcnNba10uYikpIHJldHVybiB7IG9rOiBmYWxzZSB9OwogICAgfQogICAgcmV0dXJuIHsgb2s6IHRydWUgfTsKICB9CgogIC8qIC0tLS0tLS0tLS0tLS0tLS0gaW50ZXJ2YWwgYW5zd2VycyAtLS0tLS0tLS0tLS0tLS0tICovCgogIGZ1bmN0aW9uIGVuZHBvaW50KHRleHQpIHsKICAgIHZhciBzID0gU3RyaW5nKHRleHQpLnRyaW0oKS5yZXBsYWNlKC9ccysvZywgJycpOwogICAgaWYgKCFzKSB0aHJvdyBuZXcgRXJyb3IoJ2VtcHR5IGVuZHBvaW50Jyk7CiAgICBpZiAoL14tPyhpbmZ8aW5maW5pdHl8XHUyMjFlKSQvaS50ZXN0KHMpKSByZXR1cm4gL14tLy50ZXN0KHMpID8gLUluZmluaXR5IDogSW5maW5pdHk7CiAgICB2YXIgdiA9IGV2YWx1YXRlKHBhcnNlKHMpLCB7fSk7CiAgICBpZiAodHlwZW9mIHYgIT09ICdudW1iZXInIHx8IGlzTmFOKHYpKSB0aHJvdyBuZXcgRXJyb3IoJ2JhZCBlbmRwb2ludCcpOwogICAgcmV0dXJuIHY7CiAgfQoKICBmdW5jdGlvbiBpdihsbywgaGkpIHsgcmV0dXJuIHsgbG86IGxvLCBoaTogaGkgfTsgfQoKICBmdW5jdGlvbiBwYXJzZUluZXF1YWxpdHlQaWVjZShwKSB7CiAgICB2YXIgbTsKICAgIHZhciBjbXAgPSAnKDw9fD49fDx8PiknOwogICAgLy8gYSA8IHggPCBiICAgKG9yIGEgPD0geCA8PSBiKQogICAgbSA9IHAubWF0Y2gobmV3IFJlZ0V4cCgnXigtPyg/OmluZnxpbmZpbml0eSl8W148Pj1dKz8pXFxzKicgKyBjbXAgKyAnXFxzKnhcXHMqJyArIGNtcCArICdcXHMqKC0/KD86aW5mfGluZmluaXR5KXxbXjw+PV0rKSQnKSk7CiAgICBpZiAobSkgcmV0dXJuIGl2KGVuZHBvaW50KG1bMV0pLCBlbmRwb2ludChtWzRdKSk7CiAgICAvLyB4IDwgYiAgLyAgeCA+PSBhCiAgICBtID0gcC5tYXRjaChuZXcgUmVnRXhwKCdeeFxccyonICsgY21wICsgJ1xccyooLT8oPzppbmZ8aW5maW5pdHkpfC4rKSQnKSk7CiAgICBpZiAobSkgewogICAgICB2YXIgdjEgPSBlbmRwb2ludChtWzJdKTsKICAgICAgcmV0dXJuIC88Ly50ZXN0KG1bMV0pID8gaXYoLUluZmluaXR5LCB2MSkgOiBpdih2MSwgSW5maW5pdHkpOwogICAgfQogICAgLy8gYSA8IHgKICAgIG0gPSBwLm1hdGNoKG5ldyBSZWdFeHAoJ14oLT8oPzppbmZ8aW5maW5pdHkpfC4rPylcXHMqJyArIGNtcCArICdcXHMqeCQnKSk7CiAgICBpZiAobSkgewogICAgICB2YXIgdjIgPSBlbmRwb2ludChtWzFdKTsKICAgICAgcmV0dXJuIC88Ly50ZXN0KG1bMl0pID8gaXYoLUluZmluaXR5LCB2MikgOiBpdih2MiwgSW5maW5pdHkpOwogICAgfQogICAgdGhyb3cgbmV3IEVycm9yKCdjYW5ub3QgcmVhZCBpbnRlcnZhbCAiJyArIHAgKyAnIicpOwogIH0KCiAgZnVuY3Rpb24gcGFyc2VJbnRlcnZhbFRleHQodGV4dCkgewogICAgdmFyIHMgPSBTdHJpbmcodGV4dCkKICAgICAgLnJlcGxhY2UoL1x1MjIxMnxcdTIwMTN8XHUyMDE0L2csICctJykKICAgICAgLnJlcGxhY2UoL1x1MjIxZS9nLCAnaW5mJykKICAgICAgLnJlcGxhY2UoL2luZmluaXR5L2dpLCAnaW5mJykKICAgICAgLnJlcGxhY2UoL1x1MjI2NC9nLCAnPD0nKQogICAgICAucmVwbGFjZSgvXHUyMjY1L2csICc+PScpCiAgICAgIC5yZXBsYWNlKC9cdTAwYjEvZywgJycpCiAgICAgIC5yZXBsYWNlKC9cYmFuZFxiL2dpLCAnXHUyMjJhJykKICAgICAgLnJlcGxhY2UoL1xib3JcYi9naSwgJ1x1MjIyYScpCiAgICAgIC5yZXBsYWNlKC9cYlVcYi9nLCAnXHUyMjJhJykKICAgICAgLnJlcGxhY2UoL1xzKy9nLCAnICcpOwoKICAgIHZhciBmb3VuZCA9IFtdOwogICAgdmFyIGJyYWNrZXRSZSA9IC8oW1xbKF0pXHMqKFteXFtcXSgpLF0rPylccyosXHMqKFteXFtcXSgpLF0rPylccyooW1xdKV0pL2c7CiAgICB2YXIgcmVzdCA9IHMucmVwbGFjZShicmFja2V0UmUsIGZ1bmN0aW9uIChtLCBsYiwgbG8sIGhpKSB7CiAgICAgIGZvdW5kLnB1c2goaXYoZW5kcG9pbnQobG8pLCBlbmRwb2ludChoaSkpKTsKICAgICAgcmV0dXJuICcgJzsKICAgIH0pOwoKICAgIHZhciBwaWVjZXMgPSByZXN0LnNwbGl0KC9cdTIyMmF8LC8pLm1hcChmdW5jdGlvbiAoeCkgeyByZXR1cm4geC50cmltKCk7IH0pCiAgICAgIC5maWx0ZXIoZnVuY3Rpb24gKHgpIHsgcmV0dXJuIHgubGVuZ3RoID4gMDsgfSk7CgogICAgcGllY2VzLmZvckVhY2goZnVuY3Rpb24gKHBpZWNlKSB7CiAgICAgIGZvdW5kLnB1c2gocGFyc2VJbmVxdWFsaXR5UGllY2UocGllY2UpKTsKICAgIH0pOwoKICAgIHJldHVybiBmb3VuZDsKICB9CgogIGZ1bmN0aW9uIHNhbWVFbmRwb2ludChhLCBiKSB7CiAgICBpZiAoYSA9PT0gSW5maW5pdHkgfHwgYiA9PT0gSW5maW5pdHkpIHJldHVybiBhID09PSBiOwogICAgaWYgKGEgPT09IC1JbmZpbml0eSB8fCBiID09PSAtSW5maW5pdHkpIHJldHVybiBhID09PSBiOwogICAgcmV0dXJuIE1hdGguYWJzKGEgLSBiKSA8PSAxZS02ICogTWF0aC5tYXgoMSwgTWF0aC5hYnMoYSksIE1hdGguYWJzKGIpKTsKICB9CgogIGZ1bmN0aW9uIGNoZWNrSW50ZXJ2YWwodGV4dCwgc3BlYykgewogICAgdmFyIGdvdDsKICAgIHRyeSB7CiAgICAgIGdvdCA9IHBhcnNlSW50ZXJ2YWxUZXh0KHRleHQpOwogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgaW52YWxpZDogdHJ1ZSB9OwogICAgfQogICAgaWYgKCFnb3QubGVuZ3RoKSByZXR1cm4geyBvazogZmFsc2UsIGludmFsaWQ6IHRydWUgfTsKCiAgICB2YXIgd2FudCA9IHNwZWMuaW50ZXJ2YWxzLm1hcChmdW5jdGlvbiAoaSkgewogICAgICByZXR1cm4gaXYoaS5sbywgaS5oaSk7CiAgICB9KTsKCiAgICBpZiAoZ290Lmxlbmd0aCAhPT0gd2FudC5sZW5ndGgpIHJldHVybiB7IG9rOiBmYWxzZSB9OwoKICAgIHZhciB1c2VkID0gZ290Lm1hcChmdW5jdGlvbiAoKSB7IHJldHVybiBmYWxzZTsgfSk7CiAgICBmb3IgKHZhciBpID0gMDsgaSA8IHdhbnQubGVuZ3RoOyBpKyspIHsKICAgICAgdmFyIGhpdCA9IC0xOwogICAgICBmb3IgKHZhciBqID0gMDsgaiA8IGdvdC5sZW5ndGg7IGorKykgewogICAgICAgIGlmICh1c2VkW2pdKSBjb250aW51ZTsKICAgICAgICBpZiAoc2FtZUVuZHBvaW50KHdhbnRbaV0ubG8sIGdvdFtqXS5sbykgJiYgc2FtZUVuZHBvaW50KHdhbnRbaV0uaGksIGdvdFtqXS5oaSkpIHsKICAgICAgICAgIGhpdCA9IGo7CiAgICAgICAgICBicmVhazsKICAgICAgICB9CiAgICAgIH0KICAgICAgaWYgKGhpdCA9PT0gLTEpIHJldHVybiB7IG9rOiBmYWxzZSB9OwogICAgICB1c2VkW2hpdF0gPSB0cnVlOwogICAgfQogICAgcmV0dXJuIHsgb2s6IHRydWUgfTsKICB9CgogIC8qIC0tLS0tLS0tLS0tLS0tLS0gcHVibGljIEFQSSAtLS0tLS0tLS0tLS0tLS0tICovCgogIGZ1bmN0aW9uIGNoZWNrKHRleHQsIHNwZWMpIHsKICAgIHZhciByYXcgPSAodGV4dCA9PSBudWxsKSA/ICcnIDogU3RyaW5nKHRleHQpLnRyaW0oKTsKICAgIGlmICghcmF3KSByZXR1cm4geyBvazogZmFsc2UsIGVtcHR5OiB0cnVlIH07CgogICAgc3dpdGNoIChzcGVjLmtpbmQpIHsKICAgICAgY2FzZSAnbnVtYmVyJzogcmV0dXJuIGNoZWNrTnVtYmVyKHJhdywgc3BlYyk7CiAgICAgIGNhc2UgJ2V4cHInOiByZXR1cm4gY2hlY2tFeHByKHJhdywgc3BlYyk7CiAgICAgIGNhc2UgJ2ludGVydmFsJzogcmV0dXJuIGNoZWNrSW50ZXJ2YWwocmF3LCBzcGVjKTsKICAgICAgZGVmYXVsdDogcmV0dXJuIHsgb2s6IGZhbHNlLCBpbnZhbGlkOiB0cnVlIH07CiAgICB9CiAgfQoKICAvKiBVc2VkIGJ5IHRoZSBnZW5lcmF0b3JzJyBzZWxmLXRlc3RzOiBldmFsdWF0ZSBhIHBsYWluIG51bWVyaWMgc3RyaW5nLiAqLwogIGZ1bmN0aW9uIHZhbHVlT2YodGV4dCkgewogICAgcmV0dXJuIGV2YWx1YXRlKHBhcnNlKHRleHQpLCB7fSk7CiAgfQoKICBnbG9iYWwuTWF0aENoZWNrID0gewogICAgY2hlY2s6IGNoZWNrLAogICAgcGFyc2U6IHBhcnNlLAogICAgZXZhbHVhdGU6IGV2YWx1YXRlLAogICAgdmFsdWVPZjogdmFsdWVPZiwKICAgIHBsYWluTGF0ZXg6IG51bGwKICB9Owp9KSh3aW5kb3cpOwo=
+/* Answer checking. Every answer is verified by evaluating the student's input,
+   never by comparing strings. Supports:
+     { kind: 'number',   value: 12.5, tol? }
+     { kind: 'expr',     variable: 'x', f: function, constantTol: true|false, domain }
+     { kind: 'interval', intervals: [{lo, hi}] }
+*/
+(function (global) {
+  'use strict';
+
+  /* ---------------- tokenizer ---------------- */
+
+  var FUNCS = {
+    sin: Math.sin, cos: Math.cos, tan: Math.tan,
+    cot: function (x) { return 1 / Math.tan(x); },
+    sec: function (x) { return 1 / Math.cos(x); },
+    csc: function (x) { return 1 / Math.sin(x); },
+    asin: Math.asin, arcsin: Math.asin,
+    acos: Math.acos, arccos: Math.acos,
+    atan: Math.atan, arctan: Math.atan,
+    sinh: Math.sinh, cosh: Math.cosh, tanh: Math.tanh,
+    ln: Math.log, log: Math.log,
+    sqrt: Math.sqrt, exp: Math.exp, abs: Math.abs
+  };
+
+  var CONSTS = { pi: Math.PI, e: Math.E };
+
+  function normalize(src) {
+    return String(src)
+      .replace(/\u2212|\u2013|\u2014/g, '-')
+      .replace(/[\u00d7\u00b7\u2022]/g, '*')
+      .replace(/\u00f7/g, '/')
+      .replace(/\u03c0/g, 'pi')
+      .replace(/\u221e/g, 'Infinity')
+      .replace(/\u221a/g, 'sqrt')
+      .replace(/\bln\(/gi, 'ln(')
+      // strip a leading "x =" / "y =" / "f(x) ="
+      .replace(/^\s*(?:y|f\s*\(\s*[a-zA-Z]\s*\)|[a-zA-Z])\s*=\s*/, '');
+  }
+
+  function tokenize(src) {
+    var s = normalize(src);
+    var out = [];
+    var i = 0;
+    while (i < s.length) {
+      var ch = s[i];
+      if (/\s/.test(ch)) { i++; continue; }
+
+      if (/[0-9.]/.test(ch)) {
+        var start = i;
+        var dots = 0;
+        while (i < s.length && /[0-9.]/.test(s[i])) {
+          if (s[i] === '.') dots++;
+          i++;
+        }
+        var text = s.slice(start, i);
+        if (dots > 1) throw new Error('bad number');
+        out.push({ type: 'num', v: parseFloat(text) });
+        continue;
+      }
+
+      if (/[a-zA-Z]/.test(ch)) {
+        var st = i;
+        while (i < s.length && /[a-zA-Z]/.test(s[i])) i++;
+        out.push({ type: 'ident', v: s.slice(st, i).toLowerCase() });
+        continue;
+      }
+
+      if ('+-*/^(),'.indexOf(ch) !== -1) {
+        out.push({ type: 'op', v: ch });
+        i++;
+        continue;
+      }
+
+      throw new Error('unexpected character "' + ch + '"');
+    }
+    if (!out.length) throw new Error('empty');
+    return out;
+  }
+
+  /* Insert implicit multiplication: 2x, 3(x+1), x sin(x), 2pi */
+  function withImplicit(tokens) {
+    var out = [];
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i];
+      var prev = out[out.length - 1];
+      if (prev) {
+        var prevEnds = prev.type === 'num' || prev.type === 'ident' || prev.v === ')';
+        var nextStarts = t.type === 'num' || t.type === 'ident' || t.v === '(';
+        if (prevEnds && nextStarts) {
+          // "sqrt(" is a call, not sqrt * (
+          var isFuncCall = prev.type === 'ident' && FUNCS[prev.v] && t.v === '(';
+          if (!isFuncCall) out.push({ type: 'op', v: '*' });
+        }
+      }
+      out.push(t);
+    }
+    return out;
+  }
+
+  /* ---------------- parser ---------------- */
+
+  function parse(src) {
+    var toks = withImplicit(tokenize(src));
+    var pos = 0;
+
+    function peek() { return toks[pos]; }
+    function next() { return toks[pos++]; }
+    function expect(v) {
+      var t = next();
+      if (!t || t.v !== v) throw new Error('expected ' + v);
+      return t;
+    }
+
+    function expr() {
+      var node = term();
+      while (peek() && (peek().v === '+' || peek().v === '-')) {
+        var op = next().v;
+        node = { t: 'bin', op: op, a: node, b: term() };
+      }
+      return node;
+    }
+
+    function term() {
+      var node = unary();
+      while (peek() && (peek().v === '*' || peek().v === '/')) {
+        var op = next().v;
+        node = { t: 'bin', op: op, a: node, b: unary() };
+      }
+      return node;
+    }
+
+    function unary() {
+      var t = peek();
+      if (t && t.v === '-') { next(); return { t: 'neg', a: unary() }; }
+      if (t && t.v === '+') { next(); return unary(); }
+      return power();
+    }
+
+    function power() {
+      var base = atom();
+      if (peek() && peek().v === '^') {
+        next();
+        return { t: 'bin', op: '^', a: base, b: unary() };
+      }
+      return base;
+    }
+
+    function atom() {
+      var t = next();
+      if (!t) throw new Error('unexpected end');
+      if (t.type === 'num') return { t: 'num', v: t.v };
+      if (t.v === '(') {
+        var inner = expr();
+        expect(')');
+        return inner;
+      }
+      if (t.type === 'ident') {
+        var name = t.v;
+        if (FUNCS[name] && peek() && peek().v === '(') {
+          next();
+          var arg = expr();
+          expect(')');
+          return { t: 'call', name: name, a: arg };
+        }
+        if (CONSTS[name] != null) return { t: 'num', v: CONSTS[name] };
+        if (/^[a-z]$/.test(name)) return { t: 'var', name: name };
+        throw new Error('unknown name "' + name + '"');
+      }
+      throw new Error('unexpected "' + t.v + '"');
+    }
+
+    var node = expr();
+    if (pos < toks.length) throw new Error('unexpected "' + toks[pos].v + '"');
+    return node;
+  }
+
+  function evaluate(node, env) {
+    switch (node.t) {
+      case 'num': return node.v;
+      case 'var':
+        if (Object.prototype.hasOwnProperty.call(env, node.name)) return env[node.name];
+        // unknown single letter: treat it as the problem's variable (forgiving)
+        if (env.__any === true) return env.__value;
+        throw new Error('unknown variable');
+      case 'neg': return -evaluate(node.a, env);
+      case 'call': return FUNCS[node.name](evaluate(node.a, env));
+      case 'bin': {
+        var a = evaluate(node.a, env);
+        var b = evaluate(node.b, env);
+        switch (node.op) {
+          case '+': return a + b;
+          case '-': return a - b;
+          case '*': return a * b;
+          case '/': return a / b;
+          case '^': return Math.pow(a, b);
+        }
+      }
+    }
+    throw new Error('bad node');
+  }
+
+  /* Remove a trailing "+ C" so the constant of integration is optional. */
+  function stripConstant(s) {
+    return String(s)
+      .replace(/\s*\+\s*[cCkK]\s*$/, '')
+      .replace(/\s*\+\s*[cC][0-9]\s*$/, '')
+      .trim();
+  }
+
+  /* ---------------- tolerances ---------------- */
+
+  function closeEnough(a, b) {
+    return Math.abs(a - b) <= 3e-3 * Math.max(1, Math.abs(a), Math.abs(b));
+  }
+
+  function toleranceFor(spec) {
+    if (spec.tol != null) return spec.tol;
+    return Math.max(0.01, Math.abs(spec.value) * 0.005);
+  }
+
+  /* ---------------- number answers ---------------- */
+
+  function checkNumber(text, spec) {
+    var val;
+    try {
+      val = evaluate(parse(stripConstant(text)), {});
+    } catch (err) {
+      return { ok: false, invalid: true };
+    }
+    if (typeof val !== 'number' || !isFinite(val)) return { ok: false, invalid: true };
+    return { ok: Math.abs(val - spec.value) <= toleranceFor(spec) };
+  }
+
+  /* ---------------- expression answers ---------------- */
+
+  var SAMPLES_POSITIVE = [0.31, 0.47, 0.68, 0.93, 1.29, 1.41, 2.13, 2.71];
+  var SAMPLES_ALL = [-2.37, -1.79, -1.13, -0.53, 0.37, 0.71, 1.19, 1.73, 2.29];
+
+  function checkExpr(text, spec) {
+    var variable = spec.variable || 'x';
+    var body = stripConstant(text)
+      .replace(/^\s*y\s*=\s*/, '')
+      .replace(/^\s*f\s*\(\s*[a-zA-Z]\s*\)\s*=\s*/, '');
+
+    var ast;
+    try {
+      ast = parse(body);
+    } catch (err) {
+      return { ok: false, invalid: true };
+    }
+
+    function mine(v) {
+      return evaluate(ast, { __any: true, __value: v, x: v, t: v });
+    }
+
+    var pts = (spec.domain === 'positive') ? SAMPLES_POSITIVE : SAMPLES_ALL;
+    var pairs = [];
+    for (var i = 0; i < pts.length; i++) {
+      var x = pts[i];
+      var a, b;
+      try {
+        a = mine(x);
+        b = spec.f(x);
+      } catch (err) {
+        continue;
+      }
+      if (!isFinite(a) || !isFinite(b)) continue;
+      pairs.push({ x: x, a: a, b: b });
+    }
+
+    if (pairs.length < 3) return { ok: false, invalid: true, domain: true };
+
+    if (spec.constantTol) {
+      // compare differences, which ignores any added constant
+      var ok = true;
+      for (var j = 1; j < pairs.length; j++) {
+        var da = pairs[j].a - pairs[0].a;
+        var db = pairs[j].b - pairs[0].b;
+        if (!closeEnough(da, db)) { ok = false; break; }
+      }
+      return { ok: ok };
+    }
+
+    for (var k = 0; k < pairs.length; k++) {
+      if (!closeEnough(pairs[k].a, pairs[k].b)) return { ok: false };
+    }
+    return { ok: true };
+  }
+
+  /* ---------------- interval answers ---------------- */
+
+  function endpoint(text) {
+    var s = String(text).trim().replace(/\s+/g, '');
+    if (!s) throw new Error('empty endpoint');
+    if (/^-?(inf|infinity|\u221e)$/i.test(s)) return /^-/.test(s) ? -Infinity : Infinity;
+    var v = evaluate(parse(s), {});
+    if (typeof v !== 'number' || isNaN(v)) throw new Error('bad endpoint');
+    return v;
+  }
+
+  function iv(lo, hi) { return { lo: lo, hi: hi }; }
+
+  function parseInequalityPiece(p) {
+    var m;
+    var cmp = '(<=|>=|<|>)';
+    // a < x < b   (or a <= x <= b)
+    m = p.match(new RegExp('^(-?(?:inf|infinity)|[^<>=]+?)\\s*' + cmp + '\\s*x\\s*' + cmp + '\\s*(-?(?:inf|infinity)|[^<>=]+)$'));
+    if (m) return iv(endpoint(m[1]), endpoint(m[4]));
+    // x < b  /  x >= a
+    m = p.match(new RegExp('^x\\s*' + cmp + '\\s*(-?(?:inf|infinity)|.+)$'));
+    if (m) {
+      var v1 = endpoint(m[2]);
+      return /</.test(m[1]) ? iv(-Infinity, v1) : iv(v1, Infinity);
+    }
+    // a < x
+    m = p.match(new RegExp('^(-?(?:inf|infinity)|.+?)\\s*' + cmp + '\\s*x$'));
+    if (m) {
+      var v2 = endpoint(m[1]);
+      return /</.test(m[2]) ? iv(-Infinity, v2) : iv(v2, Infinity);
+    }
+    throw new Error('cannot read interval "' + p + '"');
+  }
+
+  function parseIntervalText(text) {
+    var s = String(text)
+      .replace(/\u2212|\u2013|\u2014/g, '-')
+      .replace(/\u221e/g, 'inf')
+      .replace(/infinity/gi, 'inf')
+      .replace(/\u2264/g, '<=')
+      .replace(/\u2265/g, '>=')
+      .replace(/\u00b1/g, '')
+      .replace(/\band\b/gi, '\u222a')
+      .replace(/\bor\b/gi, '\u222a')
+      .replace(/\bU\b/g, '\u222a')
+      .replace(/\s+/g, ' ');
+
+    var found = [];
+    var bracketRe = /([\[(])\s*([^\[\](),]+?)\s*,\s*([^\[\](),]+?)\s*([\])])/g;
+    var rest = s.replace(bracketRe, function (m, lb, lo, hi) {
+      found.push(iv(endpoint(lo), endpoint(hi)));
+      return ' ';
+    });
+
+    var pieces = rest.split(/\u222a|,/).map(function (x) { return x.trim(); })
+      .filter(function (x) { return x.length > 0; });
+
+    pieces.forEach(function (piece) {
+      found.push(parseInequalityPiece(piece));
+    });
+
+    return found;
+  }
+
+  function sameEndpoint(a, b) {
+    if (a === Infinity || b === Infinity) return a === b;
+    if (a === -Infinity || b === -Infinity) return a === b;
+    return Math.abs(a - b) <= 1e-6 * Math.max(1, Math.abs(a), Math.abs(b));
+  }
+
+  function checkInterval(text, spec) {
+    var got;
+    try {
+      got = parseIntervalText(text);
+    } catch (err) {
+      return { ok: false, invalid: true };
+    }
+    if (!got.length) return { ok: false, invalid: true };
+
+    var want = spec.intervals.map(function (i) {
+      return iv(i.lo, i.hi);
+    });
+
+    if (got.length !== want.length) return { ok: false };
+
+    var used = got.map(function () { return false; });
+    for (var i = 0; i < want.length; i++) {
+      var hit = -1;
+      for (var j = 0; j < got.length; j++) {
+        if (used[j]) continue;
+        if (sameEndpoint(want[i].lo, got[j].lo) && sameEndpoint(want[i].hi, got[j].hi)) {
+          hit = j;
+          break;
+        }
+      }
+      if (hit === -1) return { ok: false };
+      used[hit] = true;
+    }
+    return { ok: true };
+  }
+
+  /* ---------------- public API ---------------- */
+
+  function check(text, spec) {
+    var raw = (text == null) ? '' : String(text).trim();
+    if (!raw) return { ok: false, empty: true };
+
+    switch (spec.kind) {
+      case 'number': return checkNumber(raw, spec);
+      case 'expr': return checkExpr(raw, spec);
+      case 'interval': return checkInterval(raw, spec);
+      default: return { ok: false, invalid: true };
+    }
+  }
+
+  /* Used by the generators' self-tests: evaluate a plain numeric string. */
+  function valueOf(text) {
+    return evaluate(parse(text), {});
+  }
+
+  global.MathCheck = {
+    check: check,
+    parse: parse,
+    evaluate: evaluate,
+    valueOf: valueOf,
+    plainLatex: null
+  };
+})(window);
